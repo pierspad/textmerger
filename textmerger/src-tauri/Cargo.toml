@@ -36,7 +36,7 @@ image = { version = "0.24", default-features = false, features = [
     "bmp",
 ] }
 mime_guess = "2.0"
-pdf-extract = "0.7"
+pdf-extract = "0.12.1"
 
 
 [profile.dev]
