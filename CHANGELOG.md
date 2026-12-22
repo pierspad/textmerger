@@ -1,3 +1,9 @@
+## [2.11.2](https://github.com/pierspad/textmerger/compare/v2.11.1...v2.11.2) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **deps:** patch Vite and PDF vulnerabilities and refresh dependencies ([9004b3e](https://github.com/pierspad/textmerger/commit/9004b3e0f689318ca44fc87122af71faad325451))
+
 ## [2.11.1](https://github.com/pierspad/textmerger/compare/v2.11.0...v2.11.1) (2026-10-08)
 
 ### 🐛 Bug Fixes
